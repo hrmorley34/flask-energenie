@@ -2,21 +2,21 @@
 name = "flask-energenie"
 version = "0.1.0"
 description = ""
-authors = [{ name = "Henry Morley", email = "henry@morley.org.uk" }]
+requires-python = ">=3.9"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+authors = [{ name = "Henry Morley", email = "henry@morley.org.uk" }]
 dependencies = ["flask (>=3.1.3,<4.0.0)", "gpiozero (>=2.0.1,<3.0.0)"]
+
+[dependency-groups]
+dev = ["black (>=25.11,<26.0)", "isort (>=6.1,<7.0)"]
+lgpio = [
+    "lgpio (>=0.2.2.0,<0.3.0.0)"
+]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
-
-[dependency-groups]
-dev = ["black (>=25.11,<26.0)", "isort (>=6.1,<7.0)"]
-
-[tool.poetry]
-package-mode = false
 
 [tool.black]
 line-length = 88
@@ -26,3 +26,9 @@ target-version = ["py39"]
 profile = "black"
 line_length = 88
 py_version = 39
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.lgpio]
+optional = true
