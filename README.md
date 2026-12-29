@@ -28,6 +28,12 @@ Create `config.json` from `config.example.json` and adjust labels as needed.
 ```bash
 poetry run flask run --host 0.0.0.0 --port 5000
 ```
+or
+```bash
+./start.sh
+```
+
+To start in the background with Screen, use `./screen-start.sh`.
 
 ### Port 80
 
